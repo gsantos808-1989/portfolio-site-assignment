@@ -25,3 +25,48 @@ jokeBtn.addEventListener('click', () => {
             console.error(error);
         });
 });
+
+// ------------------------------
+// BUTTON CHANGES CONTENT
+// ------------------------------
+const changeBtn = document.querySelector('#change-btn');
+const message = document.querySelector('#message');
+
+changeBtn.addEventListener('click', () => {
+    message.textContent = "You clicked the button! The content changed.";
+});
+
+
+// ------------------------------
+// STYLE CHANGES ON INPUT
+// ------------------------------
+const colorInput = document.querySelector('#color-input');
+const colorBox = document.querySelector('#color-box');
+
+colorInput.addEventListener('input', () => {
+    const color = colorInput.value.toLowerCase();
+    colorBox.style.backgroundColor = color;
+});
+
+// ------------------------------
+// DYNAMIC LIST (ADD + REMOVE)
+// ------------------------------
+const itemInput = document.querySelector('#item-input');
+const addItemBtn = document.querySelector('#add-item-btn');
+const itemList = document.querySelector('#item-list');
+
+addItemBtn.addEventListener('click', () => {
+    const text = itemInput.value.trim();
+    if (text === "") return;
+
+    const li = document.createElement('li');
+    li.textContent = text;
+
+    // Bonus: click item to remove it
+    li.addEventListener('click', () => {
+        li.remove();
+    });
+
+    itemList.appendChild(li);
+    itemInput.value = "";
+});
