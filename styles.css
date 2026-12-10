@@ -183,3 +183,43 @@ footer {
     margin-top: 10px;
     border: 2px solid #333;
 }
+
+/* Contact Form */
+
+fieldset { 
+   background-color: var(--accent);
+   color: var(--primary);
+   border: 2px solid var(--primary);
+   border-radius: 8px;
+   padding: 20px;
+}
+
+fieldset label {
+   display: block;
+   margin-top: 10px;
+}
+
+fieldset input {
+   width: 100%;
+   padding: 8px;
+   margin-top: 5px;
+   margin-bottom: 10px;
+   box-sizing: border-box;
+}
+
+.error {
+    color: #ff4d4d;
+    font-size: 0.9rem;
+    min-height: 20px;
+}
+
+.success {
+    color: var(--primary);
+    font-weight: bold;
+}
+
+#successMessage,
+#apiResult {
+    color: var(--primary);
+    margin-top: 10px;
+}
