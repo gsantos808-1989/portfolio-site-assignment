@@ -29,21 +29,35 @@
     <section class="content-box">
         <h2>Contact</h2>
 
-        <form>
+        <form id="contactForm">
+            
             <fieldset>
-                <legend>Contact Information</legend>
+                <legend>Contact Me</legend>
 
-                    <label for="name">Name:</label>
+                    <label for="name">Name *</label>
                     <input type="text" id="name" name="name" required>
-
-                    <label for="email">Email:</label>
+            <div class="error" id="nameError"></div>
+                
+                    <label for="email">Email *</label>
                     <input type="email" id="email" required>
-            </textarea>
-                    <p class="error=message">Pleadse fill out all required fields before submitting.</p>
+                <div class="error" id="emailError"></div>
 
-                    <button type="submit">Send Message</button>
-            </fieldset>
-        </form>
+                <label for="phone">Phone *</label>
+                <input type="tel" id="phone" name="phone" required>
+            <div class="error" id="phoneError"></div>
+
+                <label for="subject">Subject *</label>
+                    <input type="text" id="subject" name="subject">
+                    <div class="error" id="subjectError"></div>
+
+<p class="error=message">Pleadse fill out all required fields before submitting.</p>
+                        
+                        <button type="submit">Send Message</button>
+
+                </fieldset>
+
+                    </form>
+
         <p>Email: gsantos2@my.campus.edu</p>
     </section>
         
