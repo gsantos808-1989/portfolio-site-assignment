@@ -6,7 +6,6 @@
 
 /* Google Fonts */
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Merriweather:wght@400;700&display=swap');
-
 /* ======================
    Skip-Link
 ===================== */
@@ -43,6 +42,12 @@ h3 {
     font-family: 'Merriweather', serif;
 }
 
+.tagline {
+    color: #cccccc;
+    font-size: 1.1rem;
+    margin-top: -10px;
+}
+
 /* ======================
    Header & Navigation
 ====================== */
@@ -55,6 +60,10 @@ h3 {
 }
 
 nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
     margin-top: 16px;
 }
 
@@ -69,6 +78,10 @@ nav a:hover {
     text-decoration: underline;
 }
 
+nav a[aria-current="page"] {
+    border-bottom: 2px solid var(--primary);
+}
+
 /* ======================
    Main Content
 ====================== */
@@ -80,9 +93,18 @@ main {
 .content-box {
     background-color: var(--accent);
     padding: 24px;
-    margin-bottom: 24px;
+    margin: 0 auto 24px auto;
+    max-width: 1000px;
     border-radius: 8px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.content-box ul {
+    padding-left: 20px;
+}
+
+.content-box li {
+    margin-bottom: 8px;
 }
 
 /* ======================
@@ -115,10 +137,15 @@ main {
     border-radius: 8px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
     flex: 1 1 300px;
+   transition: transform 0.3s ease;
 }
 
 .project-card h3 {
     color: var(--primary);
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
 }
 
 /*======================
@@ -126,7 +153,7 @@ main {
 ==================== */
 
 .btn {
-   display: inline-block;
+    display: inline-block;
     margin-top: 15px;
     padding: 12px 20px;
     background-color: #b00020;
@@ -134,11 +161,12 @@ main {
     text-decoration: none;
     border-radius: 5px;
     font-weight: bold;
-    transition: background-color 0.3s ease;
+    transition: all 0.3s ease;
 }
 
 .btn:hover {
    background-color: #8a0018;
+   transform: translateY(-2px);
 }
 
 /* ======================
@@ -175,7 +203,7 @@ footer {
     }
 
     .about-grid,
-    .projects-grid {
+    .project-grid {
         flex-direction: column;
     }
 
@@ -238,6 +266,14 @@ fieldset label {
 }
 
 fieldset input {
+   width: 100%;
+   padding: 8px;
+   margin-top: 5px;
+   margin-bottom: 10px;
+   box-sizing: border-box;
+}
+
+fieldset textarea {
    width: 100%;
    padding: 8px;
    margin-top: 5px;
