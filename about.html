@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+    <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -8,22 +8,40 @@
 </head>
 <body>
 
+<a class="skip-link" href="#main-content">
+    Skip to main content
+</a>
+    
 <header id="main-header">
     <h1>About Me</h1>
 
     <nav>
     <a href="index.html">Home</a> 
     <a href="projects.html">Projects</a> 
-    <a href="about.html">About/Contact</a>
+    <a href="about.html" aria-current="page">About/Contact</a>
     </nav>
 </header>
 
-<main>
+<main id="main-content">>
     <div class="about-grid">
         
     <section class="content-box">
         <h2>About</h2>
-        <p>I am a student and a Merchandising Service Team associate at Lowe's.</p>
+       <p>
+I am an aspiring IT and cybersecurity professional currently building
+skills in web development, networking, and technical support. Alongside
+my studies, I work as a Merchandising Service Team Associate at Lowe's,
+where I have developed strong problem-solving, teamwork, organization,
+and customer service skills.
+</p>
+
+        <h3>Career Goals</h3>
+
+<p>
+My goal is to build a career in information technology and cybersecurity while continuing to develop techninal skills through hands-on projects,
+coursework, and professional experience.
+</p>
+    
     </section>
 
     <section class="content-box">
@@ -47,18 +65,34 @@
             <div class="error" id="phoneError"></div>
 
                 <label for="subject">Subject *</label>
-                    <input type="text" id="subject" name="subject">
+                    <input type="text" id="subject" name="subject" required>
                     <div class="error" id="subjectError"></div>
 
-<p class="error-message">Please fill out all required fields before submitting.</p>
+                <label for="message">Message *</label>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    rows*"5"
+                    required></textarea>
+
+            <div class="error" id="messageError"></div>
+
+        <p class="error-message">Please fill out all required fields before submitting.</p>
                         
-                        <button type="submit">Send Message</button>
+                  <button type="submit">Send Message</button>
 
                 </fieldset>
 
                     </form>
 
-        <p>Email: gsantos2@my.campus.edu</p>
+<p>
+Email:
+<a href="mailto:gsantos2@my.campus.edu">
+    gsantos2@my.campus.edu
+</a>
+</p>
+        
     </section>
         
     </div>
@@ -66,6 +100,12 @@
 
 <footer>
     <p>&copy; 2026 Georgian Santos</p>
+
+      <p>
+        <a href="index.html">Home</a> |
+        <a href="projects.html">Projects</a>
+    </p>
+    
 </footer>
 
 <script src="script.js"></script>
