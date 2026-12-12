@@ -4,8 +4,28 @@
    --neutral: #1E1E24; /* 60% page background*/
 }
 
-/* Google Fonts */
+/*=======================
+   Google Fonts
+===================== */
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Merriweather:wght@400;700&display=swap');
+
+/* ======================
+   Skip Link
+===================== */
+
+.skip-link {
+   position: absolute;
+   left: -9999px;
+}
+
+.skip-link:focus {
+   left: 10px;
+   top: 10px;
+   background: white;
+   color: black;
+   padding: 10px;
+   z-index: 1000;
+}
 
 /* ======================
    General Styles
@@ -117,11 +137,11 @@ footer {
 
 #main-header.dark-theme {
    background-color: #222;
-   color: white;
+   color: var(--accent);
 }
 
 #main-header.dark-theme a {
-   color: white;
+   color: var(--accent);
 }
 
 /* ======================
