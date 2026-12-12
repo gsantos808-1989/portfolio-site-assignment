@@ -297,3 +297,7 @@ fieldset textarea {
     color: var(--primary);
     margin-top: 10px;
 }
+
+a[href^="mailto:"] {
+    color: var(--primary);
+}
