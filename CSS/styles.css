@@ -239,7 +239,7 @@ footer {
     max-width: 100%;
     height: auto;
     border-radius: 10px;
-    border: 3px solid red;
+    border: 3px solid var(--primary);
 }
 
 .color-box {
