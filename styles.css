@@ -103,7 +103,7 @@ main {
    Projects Page Layout
 ====================== */
 
-.projects-grid {
+.project-grid {
     display: flex;
     gap: 24px;
     flex-wrap: wrap;
