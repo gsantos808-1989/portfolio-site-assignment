@@ -3,39 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home</title>
+    <title>Georgiann Santos Portfolio | Home</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-   
+   <a class="skip-link" href="#main-content"> 
+           Skip to main content
+   </a>
+        
     <header id="main-header">
         <h1 id="main-title">Georgiann Santos</h1>
 
-        <button id="theme-btn">Dark Mode</button>
+        <button type="button" id="theme-btn">Dark Mode</button>
 
         <nav>
-            <a href="index.html">Home</a> 
+            <a href="index.html" aria-current="page">Home</a> 
             <a href="projects.html">Projects</a> 
             <a href="about.html">About/Contact</a>
         </nav>
     </header>
 
-    <main>
+    <main id="main-content">>
         <section class="content-box">
         <h2>Welcome</h2>
             
             <img
                 src="green mask.png"
-                alt="Green Mask Hacker"
+                alt="Stylized green hacker mask profile image"
                 class="profile-image">
             
-       <p>Hello! Welcome to my portfolio website. I am a student learning HTML and web development and have experience as a Merchandising Service Associate at Lowe's. </p>
+       <p>Hello! Welcome to my portfolio website.  I am Georgiann Santos, a student learning web development and information technology. My experience as a Merchandising Service Associate at Lowe's has helped me develop strong problem-solving, teamwork, and customer service skills. This portfolio highlights my projects, technical skills, and professional growth. </p>
        </section>
 
         <section class="content-box">
     <h2>Random Joke</h2>
     <p id="joke-text">Click the button to load a joke!</p>
-    <button id="joke-btn">Get Joke</button>
+    <button type="button" id="joke-btn">Get Joke</button>
 </section>
 
             <section class="content-box">
@@ -43,7 +46,7 @@
 
     <!-- Button changes content -->
     <p id="message">Click the button to change this text.</p>
-    <button id="change-btn">Change Message</button>
+    <button type="button" id="change-btn">Change Message</button>
 
     <hr>
 
@@ -56,15 +59,16 @@
 
     <!-- Dynamic list -->
     <h3>My Dynamic List</h3>
+        <label for="item-input">Add an item to the list:</label>       
     <input id="item-input" type="text" placeholder="Add an item">
-    <button id="add-item-btn">Add Item</button>
+    <button type="button" id="add-item-btn">Add Item</button>
 
     <ul id="item-list"></ul>
 </section>
        </main>
 
        <footer>
-        <p>&copy; 2026 Georgian Santos</p>
+        <p>&copy; 2026 Georgiann Santos</p>
        </footer>
 
 <script src="script.js">
