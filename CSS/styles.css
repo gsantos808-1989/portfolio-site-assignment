@@ -156,7 +156,7 @@ main {
     display: inline-block;
     margin-top: 15px;
     padding: 12px 20px;
-    background-color: #b00020;
+    background-color: var(--primary);
     color: white;
     text-decoration: none;
     border-radius: 5px;
