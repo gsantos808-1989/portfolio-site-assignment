@@ -205,7 +205,7 @@ footer a {
 }
 
 footer a:hover {
-    color: white;
+    color: var(--primary);
     text-decoration: underline;
 }
 
