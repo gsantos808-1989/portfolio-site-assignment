@@ -165,8 +165,8 @@ main {
     display: inline-block;
     margin-top: 15px;
     padding: 12px 20px;
-    background-color: var(--primary);
-    color: white;
+    background-color: var(--neutral);
+    color: var(--primary);
     text-decoration: none;
     border-radius: 5px;
     font-weight: bold;
