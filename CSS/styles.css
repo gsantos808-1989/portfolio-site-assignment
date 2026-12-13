@@ -254,7 +254,7 @@ footer {
 .color-box {
     width: 150px;
     height: 150px;
-    background: lightgray;
+    background: var(--accent);
     margin-top: 10px;
     border: 2px solid #333;
 }
