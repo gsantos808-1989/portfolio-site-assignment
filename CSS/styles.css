@@ -20,8 +20,8 @@
 .skip-link:focus {
    left: 10px;
    top: 10px;
-   background: white;
-   color: black;
+   background: var(--neutral);
+   color: var(--primary);
    padding: 10px;
    z-index: 1000;
 }
