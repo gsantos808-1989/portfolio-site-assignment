@@ -100,7 +100,7 @@ main {
 }
 
 .content-box {
-    background-color: var(--accent);
+    background-color: #4D6055;
     padding: 24px;
     margin: 0 auto 24px auto;
     max-width: 1000px;
