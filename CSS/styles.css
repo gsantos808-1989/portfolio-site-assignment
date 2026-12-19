@@ -1,7 +1,7 @@
 :root{
-   --primary: #78D99A; /* 30%: text, header */
+   --primary: #05f148; /* 30%: text, header */
    --accent: #565857; /* 10%: boarders, highlights */
-   --neutral: #1E1E24; /* 60% page background*/
+   --neutral: #1E2420; /* 60% page background*/
 }
 
 /* Google Fonts */
